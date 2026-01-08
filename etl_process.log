@@ -1,0 +1,41 @@
+2026-01-08 00:38:27,346 - INFO - Starting data extraction for client: pharma_sales
+2026-01-08 00:38:27,346 - INFO - Reading data from Pharma_Sales_Database_Dirty.xlsx
+2026-01-08 00:38:29,188 - INFO - Data loaded successfully. Shape: (10500, 20)
+2026-01-08 00:51:30,317 - INFO - Starting data extraction for client: pharma_sales
+2026-01-08 00:51:30,317 - INFO - Reading data from Pharma_Sales_Database_Dirty.xlsx
+2026-01-08 00:51:31,934 - INFO - Starting data transformation
+2026-01-08 00:51:31,934 - INFO - Handling missing values
+2026-01-08 00:51:31,940 - INFO - Missing values per column:
+customer_id               0
+customer_name           849
+region_id                 0
+sales_rep_id              0
+manager_id                0
+manager_name           1045
+product_id                0
+date                      0
+transaction_id            0
+transaction_type          0
+quantity                  0
+sales_amount              0
+unit_price              526
+cost                      0
+product_name              0
+product_type              0
+product_category          0
+product_subcategory       0
+region                    0
+sales_rep_name         1066
+dtype: int64
+2026-01-08 00:51:32,015 - INFO - Missing values handled. New shape: (10500, 20)
+2026-01-08 00:51:32,015 - INFO - Checking for duplicate transactions based on transaction_id
+2026-01-08 00:51:32,017 - INFO - Removed 500 duplicate rows. New shape: (10000, 20)
+2026-01-08 00:51:32,017 - INFO - Standardizing date formats for columns: ['date']
+2026-01-08 00:51:33,055 - INFO - Date formats standardized to YYYY-MM-DD
+2026-01-08 00:51:33,057 - INFO - Converting numeric columns: ['sales_amount', 'quantity', 'unit_price', 'cost']
+2026-01-08 00:51:33,071 - INFO - Numeric columns converted
+2026-01-08 00:51:33,071 - INFO - Cleaning string columns: ['customer_name', 'manager_name', 'product_name', 'product_type', 'product_category', 'product_subcategory', 'sales_rep_name', 'region']
+2026-01-08 00:51:33,103 - INFO - String columns cleaned
+2026-01-08 00:51:33,103 - INFO - Data transformation completed. Final shape: (10000, 20)
+2026-01-08 00:51:33,103 - INFO - Saving cleaned data to Pharma_Sales_Database_Cleaned.xlsx
+2026-01-08 00:51:37,887 - INFO - Data cleaning complete. Saved to Pharma_Sales_Database_Cleaned.xlsx
